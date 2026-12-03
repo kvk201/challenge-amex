@@ -125,3 +125,11 @@ npm run build
   request counts in a real browser.
 - **Request recovery:** Failed requests currently remain as errors in the cache.
   A future implementation could offer explicit retry or cache expiry.
+
+### Additional Repository Improvements
+
+Given the time constraint, I prioritized implementing the caching library, TypeScript validation, and build configuration. With additional time, I would introduce:
+
+- **ESLint:** Enforce coding standards, detect potential bugs, and validate React Hook usage.
+- **Prettier:** Maintain consistent code formatting across the repository.
+- **Automated testing:** Introduce Vitest and React Testing Library to test caching behavior, request deduplication, error handling, and SSR cache initialization.
